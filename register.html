@@ -1,0 +1,117 @@
+<!-- <!DOCTYPE html>
+<html lang="en"> -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- google fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&family=Story+Script&display=swap"
+        rel="stylesheet" />
+    <!-- google fonts  -->
+    <!-- wow css  -->
+    <link rel="stylesheet" href="css/wow.min.css" />
+    <!-- animate css  -->
+    <link rel="stylesheet" href="css/animate.min.css" />
+    <!-- fontawsome css -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- bootstrap css  -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- mdbootsrap  -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <!-- style css  -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body style="background-color: #f6f8ff;">
+
+    <!-- Start Form Section & Create Account  -->
+
+    <div class="create mt-5 p-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 ">
+                    <img src="img/56f58c5bbae6320e1aa5d36445fd722b.jpg" alt="">
+                </div>
+
+                <div class="col-md-6 box-header">
+
+                    <h1>Create Account</h1>
+                    <h5 class="text-muted my-3">Go ahead and sign up, let everyone <br> know how awesome you are!</h5>
+                    <h4 id="result"></h4>
+
+                    <form action="created.html" method="post" onsubmit=" return validate();">
+
+                        <div id="errorMessage"></div>
+
+                        <div class="input-group mb-3 mt-4">
+                            <span class="input-group-text bg-white border-right-0">
+                                <i class="fa fa-user text-muted"></i>
+                            </span>
+                            <input type="text" class="form-control border-left-0 " placeholder="Username" name="user"
+                                id="user">
+                        </div>
+
+                        <div class="input-group mb-3 mt-4">
+                            <span class="input-group-text bg-white border-right-0">
+                                <i class="fa  fa-envelope text-muted"></i>
+                            </span>
+                            <input type="text" class="form-control border-left-0 " placeholder="E-Mail" name="email"
+                                id="email">
+                        </div>
+
+                        <div class="input-group mb-3 mt-4">
+                            <span class="input-group-text bg-white border-right-0">
+                                <i class="fa fa-lock text-muted"></i>
+                            </span>
+                            <input type="text" class="form-control border-left-0 " placeholder="Password" name="pass"
+                                id="pass">
+                        </div>
+
+                        <div class="input-group mb-3 mt-4">
+                            <span class="input-group-text bg-white border-right-0">
+                                <i class="fa fa-lock text-muted"></i>
+                            </span>
+                            <input type="text" class="form-control border-left-0 " placeholder="Confirm Password"
+                                name="confirm" id="confirm">
+                        </div>
+
+
+                        <button type="submit" class="btn btn-primary btn-block mt-4 mb-5">Create New Account</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- End Form Section & Create Account  -->
+
+
+
+    <!-- fontawsome js-->
+    <script src="js/all.min.js"></script>
+    <!-- wow js  -->
+    <script src="js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <!-- wow js  -->
+    <!-- jquery js  -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper js  -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrap js  -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- mdbootstrap js  -->
+    <script src="js/mdb.min.js"></script>
+    <!-- main js  -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
